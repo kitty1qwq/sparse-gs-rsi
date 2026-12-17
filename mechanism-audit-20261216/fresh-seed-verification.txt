@@ -1,0 +1,1 @@
+PASS: freshly retrained seed11 matches all 18 rounds, metrics, query/pseudo IDs, actions, rewards, detector/teacher/policy hashes, startup IDs and final detector checkpoint.

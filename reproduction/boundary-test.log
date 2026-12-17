@@ -1,0 +1,8 @@
+test_unexposed_labels_cannot_change_decisions (test_boundary.Boundary.test_unexposed_labels_cannot_change_decisions) ... rl 11 1 True 0.00019 1604
+rl 11 1 True 0.00019 1604
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.840s
+
+OK

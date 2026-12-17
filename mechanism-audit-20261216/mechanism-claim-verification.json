@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "seed": 11,
+  "rounds": 18,
+  "policy_replay": "exact hash match in all rounds",
+  "reward_effect": "removing reward advantage changes policy weights on the observed state/action trajectory",
+  "counterfactual_scope": "sensitivity test only; does not estimate counterfactual test AP",
+  "records": [
+    {
+      "round": 1,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.2373218834400177,
+      "observed_state_probability_l1": 0.10359030961990356
+    },
+    {
+      "round": 2,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.3301236629486084,
+      "observed_state_probability_l1": 0.15800073742866516
+    },
+    {
+      "round": 3,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.4154786765575409,
+      "observed_state_probability_l1": 0.2075246274471283
+    },
+    {
+      "round": 4,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.5127404928207397,
+      "observed_state_probability_l1": 0.22252821922302246
+    },
+    {
+      "round": 5,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.6032149791717529,
+      "observed_state_probability_l1": 0.21947970986366272
+    },
+    {
+      "round": 6,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.6905261874198914,
+      "observed_state_probability_l1": 0.20678147673606873
+    },
+    {
+      "round": 7,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.8048674464225769,
+      "observed_state_probability_l1": 0.23046821355819702
+    },
+    {
+      "round": 8,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.8538944721221924,
+      "observed_state_probability_l1": 0.2238558828830719
+    },
+    {
+      "round": 9,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.8653897643089294,
+      "observed_state_probability_l1": 0.20538492500782013
+    },
+    {
+      "round": 10,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.847839891910553,
+      "observed_state_probability_l1": 0.1895664781332016
+    },
+    {
+      "round": 11,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.8394469022750854,
+      "observed_state_probability_l1": 0.17347125709056854
+    },
+    {
+      "round": 12,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.8519366383552551,
+      "observed_state_probability_l1": 0.17603474855422974
+    },
+    {
+      "round": 13,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.8825266361236572,
+      "observed_state_probability_l1": 0.20847350358963013
+    },
+    {
+      "round": 14,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.8997876048088074,
+      "observed_state_probability_l1": 0.2234821915626526
+    },
+    {
+      "round": 15,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.9234760403633118,
+      "observed_state_probability_l1": 0.23987340927124023
+    },
+    {
+      "round": 16,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.9189819097518921,
+      "observed_state_probability_l1": 0.20591974258422852
+    },
+    {
+      "round": 17,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.9183648228645325,
+      "observed_state_probability_l1": 0.14551791548728943
+    },
+    {
+      "round": 18,
+      "policy_hash_matches": true,
+      "reward_removed_parameter_l2": 0.9187554121017456,
+      "observed_state_probability_l1": 0.17568883299827576
+    }
+  ]
+}

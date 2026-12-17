@@ -1,0 +1,704 @@
+[
+  {
+    "round": 1,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.2671739459037781,
+      0.30898088216781616,
+      0.42384517192840576
+    ],
+    "reward": -0.01219779652097408,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "02755169d9f90b29568a8d202d02e1114a13dce028c1b06cca5d99c242de4fae",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 2.9580978662124835e-05,
+      "prevalence": 0.46917471289634705,
+      "positive_fraction": 0.4485677182674408,
+      "guard_bce": 0.6570671796798706
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 2,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.2594923973083496,
+      0.31344372034072876,
+      0.42706382274627686
+    ],
+    "reward": -0.003015217300941231,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "24e8ee19f585e27bd636b0d970f761af5883f78d4397a78faa490d7a7c17fcbf",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 2.8010055757476948e-05,
+      "prevalence": 0.4192214608192444,
+      "positive_fraction": 0.3502604365348816,
+      "guard_bce": 0.6260675191879272
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 3,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.2541748881340027,
+      0.31739142537117004,
+      0.42843368649482727
+    ],
+    "reward": -0.008831310140102744,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "b325bd22d5e29b3660fbcf4361885fef680518f14b550b4ea85edbde45e683ed",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.1675681384513155e-05,
+      "prevalence": 0.40689539909362793,
+      "positive_fraction": 0.3502604365348816,
+      "guard_bce": 0.6439206600189209
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 4,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.2473796308040619,
+      0.3217078149318695,
+      0.430912584066391
+    ],
+    "reward": -0.011978580626568203,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "330475c6e3745a6eca67d654f3164046d3cc72d8b1b2d9171cdc274c666dfc05",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.301488686702214e-05,
+      "prevalence": 0.4683372974395752,
+      "positive_fraction": 0.439453125,
+      "guard_bce": 0.6617887616157532
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 5,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.2409755438566208,
+      0.3259615898132324,
+      0.4330627918243408
+    ],
+    "reward": -0.012366656503672859,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "2cb1821572e6516f65d62975a249d7c59c545c2013051ff501a1ea5e981f7ebf",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.0464809242403135e-05,
+      "prevalence": 0.4692928194999695,
+      "positive_fraction": 0.3932291865348816,
+      "guard_bce": 0.6318308115005493
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 6,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.23496198654174805,
+      0.3301551938056946,
+      0.4348828196525574
+    ],
+    "reward": -0.0015045927571932791,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "4dc1109a83c991755f254d4241dec7002b128bbb9c522f7b1c3b65105f1a886e",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.065758210141212e-05,
+      "prevalence": 0.4264101982116699,
+      "positive_fraction": 0.3938802182674408,
+      "guard_bce": 0.6756619215011597
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 7,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.23015323281288147,
+      0.3341197073459625,
+      0.435727059841156
+    ],
+    "reward": -0.007944092467369046,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "9512e9e76cdb7be287fccddc48c642e787026906f961389214b91bae370f27f6",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 2.7895523089682683e-05,
+      "prevalence": 0.40781086683273315,
+      "positive_fraction": 0.333984375,
+      "guard_bce": 0.6360837817192078
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 8,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.22376906871795654,
+      0.33843860030174255,
+      0.4377923309803009
+    ],
+    "reward": -0.006583499694556849,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "a759cfb91148c00a777bec45ee42880bc97d794755b8f5bf464d94d9d8bdd7b5",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.275986819062382e-05,
+      "prevalence": 0.4589022994041443,
+      "positive_fraction": 0.4264323115348816,
+      "guard_bce": 0.657443106174469
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 9,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.21825569868087769,
+      0.342596173286438,
+      0.4391481578350067
+    ],
+    "reward": -0.0021245130230695963,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "63b06764fdbd3aa338bc3eaf167e917e2e30b0de326b0ad1df28336cf314b4df",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.7083002098370343e-05,
+      "prevalence": 0.44378793239593506,
+      "positive_fraction": 0.40234375,
+      "guard_bce": 0.6412254571914673
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 10,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.21314109861850739,
+      0.3466939330101013,
+      0.4401649832725525
+    ],
+    "reward": -0.007803813277043049,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "d35e870fe2dff92c172ecd9add7ec17e909cf4818b107f0895a05d54038d16a4",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.5271757951704785e-05,
+      "prevalence": 0.4608626365661621,
+      "positive_fraction": 0.46484375,
+      "guard_bce": 0.6904723644256592
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 11,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.20722675323486328,
+      0.35095974802970886,
+      0.44181349873542786
+    ],
+    "reward": -0.006850735874417425,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "280a968fc976fbf7eab1d476830e571550f0fbc7b140c9a56479c42da41232c6",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.1110372219700366e-05,
+      "prevalence": 0.4597958028316498,
+      "positive_fraction": 0.4270833432674408,
+      "guard_bce": 0.6331831216812134
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 12,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.20204001665115356,
+      0.35509762167930603,
+      0.442862331867218
+    ],
+    "reward": -0.000829843722840451,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "b3818a7c05e8997567dc17203c0ab4acb975e026a97d06ee27a2021d1c125282",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 2.691914778552018e-05,
+      "prevalence": 0.4283420443534851,
+      "positive_fraction": 0.361328125,
+      "guard_bce": 0.5953570604324341
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 13,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.19740942120552063,
+      0.3591468036174774,
+      0.4434438645839691
+    ],
+    "reward": -0.0016065534297027286,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "33738a2818ead931e5258dd625f6ff5e43bd9748cfbb976f7ad8014d93a1a356",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 2.6571569833322428e-05,
+      "prevalence": 0.44646406173706055,
+      "positive_fraction": 0.404296875,
+      "guard_bce": 0.6211464405059814
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 14,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.19231724739074707,
+      0.36328473687171936,
+      0.44439801573753357
+    ],
+    "reward": -0.03418623519110042,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "eb96c187fd84666c1570af4fc9ab26a103ddeea6b7c271040bc5349ef029f8a1",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.547243250068277e-05,
+      "prevalence": 0.4925805926322937,
+      "positive_fraction": 0.4837239682674408,
+      "guard_bce": 0.6373887062072754
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 15,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.18478891253471375,
+      0.36780592799186707,
+      0.44740521907806396
+    ],
+    "reward": -0.0012677273908767719,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "99aee35932360776e6f268c509b0d32e4b8a5ef618e2741b2e1d6013f0466b90",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.5942739486927167e-05,
+      "prevalence": 0.43485817313194275,
+      "positive_fraction": 0.3951823115348816,
+      "guard_bce": 0.6374845504760742
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 16,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.18268249928951263,
+      0.37147191166877747,
+      0.4458456337451935
+    ],
+    "reward": -0.010221579712812458,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "9a45dcf4b79f896890150f79c1e51b703857992cc83954f2b5b76111982c68d3",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.732917321030982e-05,
+      "prevalence": 0.4648561477661133,
+      "positive_fraction": 0.4322916865348816,
+      "guard_bce": 0.6388962864875793
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 17,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.17735591530799866,
+      0.37563228607177734,
+      0.4470117390155792
+    ],
+    "reward": -0.03505835429905346,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "45033076071ae2cd6aaedbd595337e7f02d23651df85569e75239a873a60389d",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.1479328754357994e-05,
+      "prevalence": 0.4936773180961609,
+      "positive_fraction": 0.4765625,
+      "guard_bce": 0.6477880477905273
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  },
+  {
+    "round": 18,
+    "action": 1,
+    "configuration": {
+      "name": "balanced",
+      "threshold": 0.7,
+      "noise": 0.04,
+      "lr": 0.0008
+    },
+    "policy_probs": [
+      0.17101459205150604,
+      0.37990322709083557,
+      0.4490821361541748
+    ],
+    "reward": -0.013669431983567293,
+    "accepted": false,
+    "parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "candidate": "adbffe21b9337fcc19dd1b4a5ef1bfc8566823c4145d896ac774444fef85a7ef",
+    "committed": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_parent": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "teacher_after": "6958682664acf80b11c134a4bafffe925e0cc367e8fe96680b9220fb0cc8cee8",
+    "policy_parent": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "policy_after": "512707b69de54d56586a291046770274a58c902e9a42c7ac25097e1ca8ecc8da",
+    "candidate_feedback": {
+      "consistency": 3.0260238418122754e-05,
+      "prevalence": 0.3991490304470062,
+      "positive_fraction": 0.3072916865348816,
+      "guard_bce": 0.662049412727356
+    },
+    "committed_feedback": {
+      "consistency": 2.3274827981367707e-05,
+      "prevalence": 0.4351641535758972,
+      "positive_fraction": 0.3828125,
+      "guard_bce": 0.6329097151756287
+    },
+    "eligible": 1604,
+    "pseudo_uses": 0,
+    "pseudo_ids": []
+  }
+]

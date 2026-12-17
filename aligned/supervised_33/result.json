@@ -1,0 +1,37 @@
+{
+  "method": "supervised",
+  "seed": 33,
+  "initial_test": {
+    "ap": 0.5382647233628189,
+    "f1": 0.4062947067238913,
+    "precision": 0.5843621399176955,
+    "recall": 0.31140350877192985,
+    "brier": 0.18540115654468536
+  },
+  "final_test": {
+    "ap": 0.5382647233628189,
+    "f1": 0.4062947067238913,
+    "precision": 0.5843621399176955,
+    "recall": 0.31140350877192985,
+    "brier": 0.18540115654468536
+  },
+  "accepted": 0,
+  "startup_proxy_labels": 256,
+  "new_oracle_queries": 0,
+  "supervised_example_uses": 23040,
+  "pseudo_example_uses": 0,
+  "pseudo_fraction": 0.0,
+  "updates": 800,
+  "initial_feedback": {
+    "consistency": 2.283797221025452e-05,
+    "prevalence": 0.3484500050544739,
+    "positive_fraction": 0.22265625,
+    "guard_bce": 0.7173954248428345
+  },
+  "final_feedback": {
+    "consistency": 2.283797221025452e-05,
+    "prevalence": 0.3484500050544739,
+    "positive_fraction": 0.22265625,
+    "guard_bce": 0.7173954248428345
+  }
+}

@@ -1,0 +1,1 @@
+PASS: startup-only proxy labels; pseudo IDs train-only and exclude anchor/guard; reward and gate recomputation; detector/teacher ancestry; frozen-policy constancy; RL policy changes; final model hashes.
